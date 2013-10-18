@@ -1,4 +1,4 @@
-## Status
+### Status
 
 **Services**
 	- Wireless: Start|Stop wireless access point. (hostapd)
@@ -19,7 +19,7 @@
 **DHCP**
 	List of IPs assigned to the connected hosts
 
-## Config
+### Config
 
 **Interfaces**
 	- Internet: Use these interfaces to connect to the internet (eth|wlan)
