@@ -42,14 +42,14 @@ List of IPs assigned to the connected hosts
 **Password**
 - change the admin password
 
-**Modules**
+### Modules
 
 List of modules (Start|Stop|Edit|View)
 
-**Logs**
+### Logs
 
 Log files for URLSNARF, URLSPOOF, DNSMASQ
 
-**Logout**
+### Logout
 
 Logout admin session
