@@ -1,8 +1,8 @@
 ### Status
 
 **Services**
-	* Wireless: Start|Stop wireless access point. (hostapd)<br>
-	* Supplicant: Connects to the internet using a wireless interface
+* Wireless: Start|Stop wireless access point. (hostapd)<br>
+* Supplicant: Connects to the internet using a wireless interface
 	- Karma: REF: http://www.digininja.org/karma/
 	- URL Snarf: Start|Stop urlsnarf
 	- URL Spoof: Start|Stop urlsnarf
