@@ -3,12 +3,12 @@
 **Services**
 * Wireless: Start|Stop wireless access point. (hostapd)<br>
 * Supplicant: Connects to the internet using a wireless interface
-	- Karma: REF: http://www.digininja.org/karma/
-	- URL Snarf: Start|Stop urlsnarf
-	- URL Spoof: Start|Stop urlsnarf
-	- Kismet: Start|Stop kismet
-	- Squid: Start|Stop squid3
-	- sslstrip: Start|Stop sslstrip
+- Karma: REF: http://www.digininja.org/karma/
+- URL Snarf: Start|Stop urlsnarf
+- URL Spoof: Start|Stop urlsnarf
+- Kismet: Start|Stop kismet
+- Squid: Start|Stop squid3
+- sslstrip: Start|Stop sslstrip
 
 **Interfaces/IP**
 	List of interfaces and IPs assigned
