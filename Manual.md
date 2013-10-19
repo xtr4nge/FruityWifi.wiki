@@ -7,6 +7,8 @@ pass: **admin**
 
 ### Status
 
+![Status](http://imageshack.us/a/img94/800/4wcu.png)
+
 **Services**
 - Wireless: Start|Stop wireless access point. (hostapd)<br>
 - Supplicant: Connects to the internet using a wireless interface
