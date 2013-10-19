@@ -30,6 +30,8 @@ List of IPs assigned to the connected hosts
 
 ### Config
 
+![Config](http://imageshack.us/a/img842/3041/anqb.png)
+
 **Interfaces**
 - Internet: Use these interfaces to connect to the internet (eth|wlan)
 - Wifi: Use these interfaces as access point (hostapd|karma)
@@ -52,6 +54,8 @@ List of IPs assigned to the connected hosts
 - change the admin password
 
 ### Modules
+
+![Modules](http://imageshack.us/a/img547/7776/iy89.png)
 
 List of modules (Start|Stop|Edit|View)
 
