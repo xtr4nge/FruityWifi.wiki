@@ -1,7 +1,9 @@
 ### Login
 
-![Login]()
-[Login](http://imageshack.us/a/img853/3782/gu4u.png)
+![Login](http://imageshack.us/a/img94/800/4wcu.png)
+
+user: admin
+pass: admin
 
 ### Status
 
