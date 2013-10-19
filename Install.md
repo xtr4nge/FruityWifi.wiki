@@ -30,7 +30,7 @@ pass: admin
 
 ### SD image for Raspberry Pi (Raspbian version)
 
-Link: <br>
+Link: [FruityWifi-1.0-SD-Raspbian](http://www.filedropper.com/fruitywifi-10-sd-raspbiantar)<br>
 sha1sum: 863e60ed821093106a6bdd7c04b03fd91263a069  FruityWifi-1.0-SD-Raspbian.tar.gz
 
 How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
