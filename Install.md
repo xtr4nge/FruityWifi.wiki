@@ -2,7 +2,7 @@
 
 script: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/master/install-FruityWifi.sh)
 
-- You need Kali Linux installed or a Live CD version to use this the script.
+- You need Kali Linux installed or a Live CD version to use this script.
 - Download the zip file from https://github.com/xtr4nge/FruityWifi/archive/master.zip
 - Unzip the file and run **install-FruityWifi.sh** (This script will install all the dependencies and setups)
 - Done. 
@@ -17,7 +17,7 @@ pass: admin
 
 script: [install-FruityWifi-rpi.sh](https://github.com/xtr4nge/FruityWifi/blob/master/install-FruityWifi-rpi.sh)
 
-- You need a Raspbian version to use this the script.
+- You need a Raspbian or Kali Linux version to use this script.
 - Download the zip file from https://github.com/xtr4nge/FruityWifi/archive/master.zip
 - Unzip the file and run **install-FruityWifi-rpi.sh** (This script will install all the dependencies and setups)
 - Done. 
