@@ -38,7 +38,7 @@ sha1sum: 863e60ed821093106a6bdd7c04b03fd91263a069  FruityWifi-1.0-SD-Raspbian.ta
 How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
 
 **IMPORTANT**: replace origin and destination path with your details <br>
-Example: `dd if=./FruityWifi-1.0-SD-Raspbian.img of=/dev/mmcblk0`
+Example: `dd if=FruityWifi-1.0-SD-Raspbian.img of=/dev/mmcblk0 bs=512k`
 
 root: **FruityWifi**
 
