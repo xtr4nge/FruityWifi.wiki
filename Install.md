@@ -35,3 +35,10 @@ Link:
 How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
 **Note**: replace kali-pi.img to FruityWifi-1.0-SD-Raspbian.img
 
+root:FruityWifi
+
+http://localhost:8000 (HTTP)
+https://localhost:8443 (HTTPS)
+
+user: admin
+pass: admin
