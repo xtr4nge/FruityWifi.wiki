@@ -1,7 +1,7 @@
 ### Login
 
-![Login](http://imageshack.us/a/img853/3782/gu4u.png)
-![Login](http://imageshack.us/scaled/thumb/94/4wcu.png)
+![Login]()
+[Login](http://imageshack.us/a/img853/3782/gu4u.png)
 
 ### Status
 
