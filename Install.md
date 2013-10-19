@@ -26,3 +26,12 @@ Go to **http://localhost/FruityWifi** (I recommend to setup https)
 
 user: admin<br>
 pass: admin
+
+
+### Installed image for Raspberry Pi (Raspbian version)
+
+Link: 
+
+How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi
+**Note**: replace kali-pi.img to FruityWifi-1.0-SD-Raspbian.img
+
