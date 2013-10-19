@@ -1,1 +1,1 @@
-Welcome to the raspberry-wifi wiki!
+Welcome to the FruityWifi wiki!
