@@ -9,7 +9,7 @@ script: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/maste
 
 Go to **http://localhost/FruityWifi** (I recommend to setup https) 
 
-user: admin
+user: admin<br>
 pass: admin
 
 
@@ -24,5 +24,5 @@ script: [install-FruityWifi-rpi.sh](https://github.com/xtr4nge/FruityWifi/blob/m
 
 Go to **http://localhost/FruityWifi** (I recommend to setup https) 
 
-user: admin
+user: admin<br>
 pass: admin
