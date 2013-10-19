@@ -7,7 +7,7 @@ pass: **admin**
 
 ### Status
 
-![Status](http://imageshack.us/a/img94/800/4wcu.png)
+![Status](http://imageshack.us/a/img690/1729/hg0j.png)
 
 **Services**
 - Wireless: Start|Stop wireless access point. (hostapd)<br>
