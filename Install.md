@@ -28,7 +28,7 @@ user: admin<br>
 pass: admin
 
 
-### Installed image for Raspberry Pi (Raspbian version)
+### SD image for Raspberry Pi (Raspbian version)
 
 Link: 
 
