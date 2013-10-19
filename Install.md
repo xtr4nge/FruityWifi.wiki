@@ -32,6 +32,6 @@ pass: admin
 
 Link: 
 
-How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi
+How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
 **Note**: replace kali-pi.img to FruityWifi-1.0-SD-Raspbian.img
 
