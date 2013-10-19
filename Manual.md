@@ -2,6 +2,7 @@
 
 ![Login](http://imageshack.us/a/img94/800/4wcu.png)
 
+url: **http://localhost/FruityWifi/**<br>
 user: **admin**<br>
 pass: **admin**
 
