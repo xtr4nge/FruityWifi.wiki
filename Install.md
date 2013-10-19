@@ -1,4 +1,6 @@
-### x86/x64 Version :: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/master/install-FruityWifi.sh)
+### x86/x64 Version
+
+script: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/master/install-FruityWifi.sh)
 
 - You need Kali Linux installed or a Live CD version to use this the script.
 - Download the zip file from https://github.com/xtr4nge/FruityWifi/archive/master.zip
@@ -11,7 +13,9 @@ user: admin
 pass: admin
 
 
-### ARM version (Raspberry Pi) :: [install-FruityWifi-rpi.sh](https://github.com/xtr4nge/FruityWifi/blob/master/install-FruityWifi-rpi.sh)
+### ARM version (Raspberry Pi)
+
+script: [install-FruityWifi-rpi.sh](https://github.com/xtr4nge/FruityWifi/blob/master/install-FruityWifi-rpi.sh)
 
 - You need a Raspbian version to use this the script.
 - Download the zip file from https://github.com/xtr4nge/FruityWifi/archive/master.zip
