@@ -36,7 +36,8 @@ Link2: [FruityWifi-1.0-SD-Raspbian](https://mega.co.nz/#!HE4CRLwK!F-d_QUBoTOO3Wc
 sha1sum: 863e60ed821093106a6bdd7c04b03fd91263a069  FruityWifi-1.0-SD-Raspbian.tar.gz
 
 How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
-**Note**: replace kali-pi.img to FruityWifi-1.0-SD-Raspbian.img
+**IMPORTANT**: replace origin and destination path with your details <br>
+Example: dd if=FruityWifi-1.0-SD-Raspbian.img of=/dev/mmcblk0
 
 root: **FruityWifi**
 
