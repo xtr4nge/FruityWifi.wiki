@@ -51,12 +51,17 @@ pass: admin
 
 **Note**: Minor fix for FruityWifi-1.0-SD-Raspbian.tar.gz
 
-edit _/etc/network/interfaces_ and comment or delete the following lines
+Edit _/etc/network/interfaces_ 
+add the following line:
 
-`allow-hotplug wlan0`<br>
-`iface wlan0 inet manual`<br>
-`wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf`<br>
-`iface default inet dhcp`<br>
+`allow-hotplug eth0`
+
+and comment or delete the following lines:
+
+` # allow-hotplug wlan0`<br>
+` # iface wlan0 inet manual`<br>
+` # wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf`<br>
+` # iface default inet dhcp`<br>
 
 exec: `apt-get remove ifplugd` <br>
 exec: `update-rc.d -f squid3 remove`
