@@ -48,17 +48,15 @@ https://localhost:8443 (HTTPS)
 user: admin <br>
 pass: admin
 <br><br>
+
 **Note**: Minor fix for FruityWifi-1.0-SD-Raspbian.tar.gz
 
 edit _/etc/network/interfaces_ and comment or delete the following lines
 
-` allow-hotplug wlan0
-
- iface wlan0 inet manual
-
- wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
-
- iface default inet dhcp `
+`allow-hotplug wlan0`<br>
+`iface wlan0 inet manual`<br>
+`wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf`<br>
+`iface default inet dhcp`<br>
 
 exec: `apt-get remove ifplug` <br>
 exec: `update-rc.d -f squid3 remove`
