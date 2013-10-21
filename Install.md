@@ -55,7 +55,7 @@ Edit **_/etc/network/interfaces_** and add the following line:
 
 `allow-hotplug eth0`
 
-and comment or delete the following lines:
+comment or delete the following lines:
 
 ` # allow-hotplug wlan0`<br>
 ` # iface wlan0 inet manual`<br>
