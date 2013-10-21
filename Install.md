@@ -51,7 +51,7 @@ pass: admin
 
 **Note**: Minor fix for FruityWifi-1.0-SD-Raspbian.tar.gz
 
-Edit _/etc/network/interfaces_ and add the following line:
+Edit **_/etc/network/interfaces_** and add the following line:
 
 `allow-hotplug eth0`
 
