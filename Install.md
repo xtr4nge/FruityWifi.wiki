@@ -58,5 +58,5 @@ edit _/etc/network/interfaces_ and comment or delete the following lines
 `wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf`<br>
 `iface default inet dhcp`<br>
 
-exec: `apt-get remove ifplug` <br>
+exec: `apt-get remove ifplugd` <br>
 exec: `update-rc.d -f squid3 remove`
