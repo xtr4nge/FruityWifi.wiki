@@ -1,4 +1,4 @@
-[Install](https://github.com/xtr4nge/FruityWifi/wiki/Install)
+[Install](https://github.com/xtr4nge/FruityWifi/wiki/Install) | 
 [Manual](https://github.com/xtr4nge/FruityWifi/wiki/Manual)
 
 ## Welcome to the FruityWifi wiki!
