@@ -1,6 +1,6 @@
 External modules can be added from the menu option **Modules**
 
-![Modules](http://img837.imageshack.us/img837/1281/1j3o.png) 
+![Modules](http://img34.imageshack.us/img34/909/4273.png) 
 
 <br>
 
