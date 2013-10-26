@@ -5,8 +5,6 @@ External modules can be added from the menu option **Modules**
 <br>
 
 ### Current external modules<br>
-[nmap](https://github.com/xtr4nge/module_nmap)
-
-[dnsspoof](https://github.com/xtr4nge/module_dnsspoof)
-
-[sslstrip](https://github.com/xtr4nge/module_sslstrip)
+[nmap](https://github.com/xtr4nge/module_nmap)<br>
+[dnsspoof](https://github.com/xtr4nge/module_dnsspoof)<br>
+[sslstrip](https://github.com/xtr4nge/module_sslstrip)<br>
