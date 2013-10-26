@@ -1,10 +1,10 @@
 External modules can be added from the menu option **Modules**
 
-![Modules](http://img34.imageshack.us/img34/909/4273.png) 
+![Modules](http://img21.imageshack.us/img21/808/rmqn.png) 
 
 <br>
 
-Current external modules
+### Current external modules<br>
 [nmap](https://github.com/xtr4nge/module_nmap)
 
 [dnsspoof](https://github.com/xtr4nge/module_dnsspoof)
