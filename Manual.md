@@ -37,7 +37,7 @@ List of IPs assigned to the connected hosts
 - Internet: Use these interfaces to connect to the internet (eth|wlan)
 - Wifi: Use these interfaces as access point (hostapd|karma)
 - Extra: Use these interfaces for extra features like Kismet
-- Supplicant: Use this interface to connect internet through wireless. Note: use a different interface as for Wifi interface
+- Supplicant: Use this interface to connect internet through wireless. **Note**: use a different interface as for Wifi interface
 
 **Wireless Setup**
 - Open | Secure: Select an Open or Secure access point. (Secure access point requires a passphrase) 
