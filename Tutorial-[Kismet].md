@@ -19,7 +19,7 @@ Done, just press Start from the Menu option Status or from Modules/Kismet.
 
 ![Kismet](http://imageshack.us/a/img13/2901/cfay.png)
 
-**Logs**
+**Logs** <br>
 Kismet option will create a new log file each time that is started. <br>
 To export and download all the captured traffic it is required to stop Kismet first. <br>
 If Kismet was used with a GPS device, the captured traffic will include the position. <br>
