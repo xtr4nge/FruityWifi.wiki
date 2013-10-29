@@ -4,3 +4,6 @@ This option can be activated from menu option Status after Wireless option is ac
 
 ![SSLStrip](http://imageshack.us/a/img12/4310/4u37.png)
 
+## New SSLStrip fork<br>
+https://github.com/xtr4nge/sslstrip
+
