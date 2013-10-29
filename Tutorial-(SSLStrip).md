@@ -13,3 +13,6 @@ The new options will be included in the **FruityWifi** SSLStrip module soon, but
 Options:<br>
 `-t <config>, --tamper <config>    Enable response tampering with settings from <config>.` <br>
 `-i , --inject                     Inject code into HTML pages using a text file (default inject.txt)`
+
+<br>
+<br>
