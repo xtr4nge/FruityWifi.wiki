@@ -7,6 +7,8 @@ This option can be activated from menu option Status after Wireless option is ac
 ### New SSLStrip fork<br>
 https://github.com/xtr4nge/sslstrip
 
-`Options:
--t <config>, --tamper <config>    Enable response tampering with settings from <config>.
--i , --inject                     Inject code into HTML pages using a text file (default inject.txt)`
+Response tamperer support (@kkotowicz) and Code Injection was implemented (@xtr4nge) in the same SSLStrip fork.
+
+Options:<br>
+`-t <config>, --tamper <config>    Enable response tampering with settings from <config>.` <br>
+`-i , --inject                     Inject code into HTML pages using a text file (default inject.txt)`
