@@ -7,7 +7,7 @@ This option can be activated from menu option Status after Wireless option is ac
 ### New SSLStrip fork<br>
 https://github.com/xtr4nge/sslstrip
 
-Response tamperer support (@kkotowicz) and Code Injection was implemented (@xtr4nge) in the same SSLStrip fork.
+Response tamperer support (@kkotowicz) and Code Injection was implemented (@xtr4nge) in the same SSLStrip fork.The new options will be included in the FruityWifi SSLStrip module this week.
 
 Options:<br>
 `-t <config>, --tamper <config>    Enable response tampering with settings from <config>.` <br>
