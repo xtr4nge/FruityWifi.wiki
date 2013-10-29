@@ -11,9 +11,9 @@ Kismet can be used with an usb GPS device.
 
 ![Kismet](http://imageshack.us/a/img24/4513/qmi9.png)
 
-**ttyUSB0** indicates if the usb GPS is connected.
-
 **GPSD** option allows us to start the GPS device to work with Kismet.
+
+**ttyUSB0** indicates if the usb GPS is connected.
 
 Done, just press Start from the Menu option Status or from Modules/Kismet.
 
