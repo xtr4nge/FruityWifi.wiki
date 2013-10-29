@@ -1,6 +1,6 @@
 ## Kismet
 
-Kismet can be used alone or simultaneously with the option Wireless activated.
+Kismet can be used alone or simultaneously with the option Wireless activated. <br>
 It is required to setup the interface from Menu option Config/Interfaces/Extra.
 
 ![Kismet](http://imageshack.us/a/img202/992/55im.png)
@@ -18,7 +18,7 @@ Kismet can be used with an usb GPS device.
 Done, just press Start from the Menu option Status or from Modules/Kismet.
 
 **Logs**
-Kismet option will create a new log file each time that is started.
-To export and download all the captured traffic it is required to stop Kismet first.
-If Kismet was used with a GPS device, the captured traffic will include the position.
-The exported/downloaded file can be imported for example into google-earth
+Kismet option will create a new log file each time that is started. <br>
+To export and download all the captured traffic it is required to stop Kismet first. <br>
+If Kismet was used with a GPS device, the captured traffic will include the position. <br>
+The exported/downloaded file can be imported for example into google-earth <br>
