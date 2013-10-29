@@ -3,13 +3,13 @@
 Kismet can be used alone or simultaneously with the option Wireless activated.
 It is required to setup the interface from Menu option Config/Interfaces/Extra.
 
-[image]
+![Kismet](http://imageshack.us/a/img202/992/55im.png)
 
 **Note**: If you want to use Kismet and Wireless options simultaneously, it is required to use 2 different interfaces.
 
 Kismet can be used with an usb GPS device.
 
-[image]
+![Kismet](http://imageshack.us/a/img24/4513/qmi9.png)
 
 **ttyUSB0** indicates if the usb GPS is connected.
 
