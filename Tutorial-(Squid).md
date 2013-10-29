@@ -14,7 +14,8 @@ If this option is active, Squid will inject each javascript file passing throw t
 By default you will find 2 scripts as an example: **pasarela_get_submit** and **pasarela_xss**
 
 **pasarela_xss** is a simple script that inject an annoying alert with the message XSS. <br>
-**pasarela_get_submit** is a script that captures the submitted form content without being noticed by the user. The captured content can be found in: /var/www/site/inject/**data.txt**
+**pasarela_get_submit** is a script that captures the submitted form content without being noticed by the user. <br>
+The captured content can be found in: /var/www/site/inject/**data.txt**
 
 **Note**: To add new scripts, just copy your script in /FruityWifi/squid.inject/ with the extension “**.js**”.
 
