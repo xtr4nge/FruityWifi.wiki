@@ -1,6 +1,9 @@
 ## Kismet
 
 Kismet can be used alone or simultaneously with the option Wireless activated. <br>
+
+![Kismet](http://imageshack.us/a/img13/2901/cfay.png)
+
 It is required to setup the interface from Menu option Config/Interfaces/Extra.
 
 ![Kismet](http://imageshack.us/a/img202/992/55im.png)
@@ -16,8 +19,6 @@ Kismet can be used with an usb GPS device.
 **ttyUSB0** indicates if the usb GPS is connected.
 
 Done, just press Start from the Menu option Status or from Modules/Kismet.
-
-![Kismet](http://imageshack.us/a/img13/2901/cfay.png)
 
 **Logs** <br>
 Kismet option will create a new log file each time that is started. <br>
