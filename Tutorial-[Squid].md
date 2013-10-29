@@ -2,7 +2,7 @@
 
 This option can be activated from menu option Status after Wireless option is active.
 
-[image]
+![Squid](http://imageshack.us/a/img163/6299/j0td.png)
 
 You will find 3 options in Squid module.
 
