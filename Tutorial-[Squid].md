@@ -10,7 +10,7 @@ You will find 3 options in Squid module.
 This option is used to **Start** or **Stop** Squid.
 
 ### Inject
-If this option is active, Squid will inject each javascript file passing throw the proxy.
+If this option is active, Squid will inject each javascript file passing throw the proxy. <br>
 By default you will find 2 scripts as an example: **pasarela_get_submit** and **pasarela_xss**
 
 **pasarela_xss** is a simple script that inject an annoying alert with the message XSS. <br>
