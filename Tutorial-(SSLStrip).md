@@ -4,7 +4,7 @@ This option can be activated from menu option Status after Wireless option is ac
 
 ![SSLStrip](http://imageshack.us/a/img585/2206/84ty.png)
 
-The SSLStrip module for FruityWifi includes the options Inject and Tamperer.
+The SSLStrip module for FruityWifi includes the options Inject and Tamperer. (more details below)
 
 ### SSLStrip fork by @xtr4nge<br>
 https://github.com/xtr4nge/sslstrip
