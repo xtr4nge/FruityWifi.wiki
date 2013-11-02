@@ -1,3 +1,8 @@
+Video
+
+YT("http://youtu.be/MLsRAfabfJ8", print = TRUE)
+
+
 ### x86/x64 Version
 
 script: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/master/install-FruityWifi.sh)
