@@ -1,3 +1,6 @@
+
+[[embed url=http://www.youtube.com/watch?v=MLsRAfabfJ8]]
+
 ### x86/x64 Version
 
 script: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/master/install-FruityWifi.sh)
