@@ -1,4 +1,4 @@
-<iframe width="420" height="345" src="http://youtu.be/MLsRAfabfJ8" frameborder="0" allowfullscreen></iframe>
+<iframe width="420" height="345" src="http://www.youtube.com/watch?v=MLsRAfabfJ8&feature=youtu.be" frameborder="0" allowfullscreen></iframe>
 
 ### x86/x64 Version
 
