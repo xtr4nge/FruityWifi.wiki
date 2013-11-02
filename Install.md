@@ -1,5 +1,3 @@
-<iframe width="420" height="345" src="http://www.youtube.com/watch?v=MLsRAfabfJ8&feature=youtu.be" frameborder="0" allowfullscreen></iframe>
-
 ### x86/x64 Version
 
 script: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/master/install-FruityWifi.sh)
