@@ -6,6 +6,8 @@ This project is a wireless network auditing tool based in the wifi Pineapple. Th
 
 ![Status](http://farm6.staticflickr.com/5494/10913832583_217319c11f_z.jpg)
 
+![Modules](http://farm6.staticflickr.com/5477/10913832783_aed9b21755_z.jpg)
+
 <script>
   (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
   (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
