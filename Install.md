@@ -64,3 +64,23 @@ comment or delete the following lines:
 
 exec: `apt-get remove ifplugd` <br>
 exec: `update-rc.d -f squid3 remove`
+
+
+### SD image for Raspberry Pi (Pwnpi version)
+
+Link: [FruityWifi-1.6-SD-pwnpi-3.0](https://mega.co.nz/#!m4giFayZ!PoGx7WcOAg0Iw5tqIXgDDR87AtY74qFfY5K-MGpp_ZQ)<br>
+
+sha1sum: 3c59109674813367478416f58d8fe0fcd6b7ff72  FruityWifi-1.6-SD-pwnpi-3.0.img.7z
+
+How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
+
+**IMPORTANT**: replace origin and destination path with your details <br>
+Example: `dd if=FruityWifi-1.0-SD-Raspbian.img of=/dev/mmcblk0 bs=512k`
+
+root: **FruityWifi**
+
+https://localhost:8443 (HTTPS)
+
+user: admin <br>
+pass: admin
+<br><br>
