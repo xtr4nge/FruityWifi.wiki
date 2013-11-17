@@ -28,7 +28,7 @@ user: admin<br>
 pass: admin
 
 
-### SD image for Raspberry Pi (Raspbian version)
+### SD image for Raspberry Pi (Raspbian version) [FruityWifi v1.0]
 
 Link1: [FruityWifi-1.0-SD-Raspbian](http://www.filedropper.com/fruitywifi-10-sd-raspbiantar)<br>
 Link2: [FruityWifi-1.0-SD-Raspbian](https://mega.co.nz/#!HE4CRLwK!F-d_QUBoTOO3Wcbq1T1FeRaPKhQkutOgpKVpE8UTkUI)<br>
@@ -66,7 +66,7 @@ exec: `apt-get remove ifplugd` <br>
 exec: `update-rc.d -f squid3 remove`
 
 
-### SD image for Raspberry Pi (Pwnpi version)
+### SD image for Raspberry Pi (Pwnpi version) [FruityWifi v1.6]
 
 Link: [FruityWifi-1.6-SD-pwnpi-3.0](https://mega.co.nz/#!m4giFayZ!PoGx7WcOAg0Iw5tqIXgDDR87AtY74qFfY5K-MGpp_ZQ)<br>
 
