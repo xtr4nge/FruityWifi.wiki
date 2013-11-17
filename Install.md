@@ -75,7 +75,9 @@ sha1sum: 3c59109674813367478416f58d8fe0fcd6b7ff72  FruityWifi-1.6-SD-pwnpi-3.0.i
 How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
 
 **IMPORTANT**: replace origin and destination path with your details <br>
-Example: `dd if=FruityWifi-1.0-SD-Raspbian.img of=/dev/mmcblk0 bs=512k`
+Example: `dd if=FruityWifi-1.0-SD-Raspbian.img of=/dev/mmcblk0 bs=512k`<br>
+
+**Note**: after copy the image in the SD card, exec `e2fsck -f /dev/mmcblk0p2`
 
 root: **FruityWifi**
 
@@ -84,6 +86,3 @@ https://localhost:8443 (HTTPS)
 user: admin <br>
 pass: admin
 <br><br>
-
-Note: after copy the image in the SD card, exec
-`e2fsck -f /dev/mmcblk0p2`
