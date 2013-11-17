@@ -84,3 +84,6 @@ https://localhost:8443 (HTTPS)
 user: admin <br>
 pass: admin
 <br><br>
+
+Note: after copy the image in the SD card, exec
+`e2fsck -f /dev/mmcblk0p2`
