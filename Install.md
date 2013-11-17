@@ -81,7 +81,7 @@ Example: `dd if=FruityWifi-1.0-SD-Raspbian.img of=/dev/mmcblk0 bs=512k`<br>
 
 root: **FruityWifi**
 <br><br>
-`/etc/init.d/apache2 start`
+Start Apache2: `/etc/init.d/apache2 start`
 <br><br>
 https://localhost:8443 (HTTPS)
 
