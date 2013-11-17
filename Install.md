@@ -80,9 +80,9 @@ Example: `dd if=FruityWifi-1.0-SD-Raspbian.img of=/dev/mmcblk0 bs=512k`<br>
 **Note**: after copy the image in the SD card, exec `e2fsck -f /dev/mmcblk0p2`
 
 root: **FruityWifi**
-<br>
+<br><br>
 `/etc/init.d/apache2 start`
-<br>
+<br><br>
 https://localhost:8443 (HTTPS)
 
 user: admin <br>
