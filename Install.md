@@ -68,9 +68,10 @@ exec: `update-rc.d -f squid3 remove`
 
 ### SD image for Raspberry Pi (Pwnpi version) [FruityWifi v1.6]
 
-Link: [FruityWifi-1.6-SD-pwnpi-3.0](https://mega.co.nz/#!m4giFayZ!PoGx7WcOAg0Iw5tqIXgDDR87AtY74qFfY5K-MGpp_ZQ)<br>
+Link: [FruityWifi-1.6-SD-Pwnpi](https://mega.co.nz/#!qgoGmabR!TACLzAzo0urI0i1tR7QF-HUodO9s5FIKh_yBLACAEEU)
+<br>
 
-sha1sum: 3c59109674813367478416f58d8fe0fcd6b7ff72  FruityWifi-1.6-SD-pwnpi-3.0.img.7z
+sha1sum: efd72dfff666dfce5b0820f30ea86dcad3825789  FruityWifi-1.6-SD-Pwnpi.img.7z
 
 How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
 
