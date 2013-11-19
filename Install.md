@@ -40,7 +40,7 @@ How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br
 **IMPORTANT**: replace origin and destination path with your details <br>
 Example: `dd if=FruityWifi-1.6-SD-pwnpi-3.0.img of=/dev/mmcblk0 bs=1M`<br>
 
-root: **FruityWifi**
+root: **toor**
 <br><br>
 http://localhost:8000 (HTTP) <br>
 https://localhost:8443 (HTTPS)
