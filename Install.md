@@ -30,10 +30,10 @@ pass: admin
 
 ### SD image for Raspberry Pi (Pwnpi version) [FruityWifi v1.6]
 
-Link: [FruityWifi-1.6-SD-Pwnpi](https://mega.co.nz/#!qgoGmabR!TACLzAzo0urI0i1tR7QF-HUodO9s5FIKh_yBLACAEEU)
+Link: [FruityWifi-1.6-SD-Pwnpi-3.0](https://mega.co.nz/#!b4hikC6C!boPG5ARio4iaFU8C408-2Aok139JrVuovC2H5skE0x8)
 <br>
 
-sha1sum: efd72dfff666dfce5b0820f30ea86dcad3825789  FruityWifi-1.6-SD-Pwnpi.img.7z
+sha1sum: 6b13c6fc67b4c29f30b92cbbfbdac13c4a1f9af2  FruityWifi-1.6-SD-Pwnpi-3.0.img.7z
 
 How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
 
