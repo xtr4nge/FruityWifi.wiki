@@ -15,7 +15,7 @@ pass: **admin**
 - Supplicant: Connects to the internet using a wireless interface
 - Karma: REF: http://www.digininja.org/karma/
 - URL Snarf: Start|Stop urlsnarf
-- URL Spoof: Start|Stop urlsnarf
+- DNS Spoof: Start|Stop dnsspoof
 - Kismet: Start|Stop kismet
 - Squid: Start|Stop squid3
 - sslstrip: Start|Stop sslstrip
