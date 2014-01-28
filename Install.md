@@ -21,7 +21,7 @@ script: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/maste
 
 - You need a Raspbian, Pwnpi or Kali Linux version to use this script.
 - Download the zip file from https://github.com/xtr4nge/FruityWifi/archive/master.zip
-- Unzip the file and run **install-FruityWifi-rpi.sh** (This script will install all the dependencies and setups)
+- Unzip the file and run **install-FruityWifi.sh** (This script will install all the dependencies and setups)
 - Done. 
 
 Go to **http://localhost/FruityWifi** (I recommend to setup https) 
