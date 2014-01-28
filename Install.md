@@ -48,3 +48,25 @@ https://localhost:8443 (HTTPS)
 user: admin <br>
 pass: admin
 <br><br>
+
+
+### SD image for Raspberry Pi (Pwnpi version) [FruityWifi v1.6]
+
+Link: [FruityWifi-1.7-SD-Raspbian](https://mega.co.nz/#!WxBjBKIS!FDocKTxYw-XXNgQIPcVmZmJhfoJz3qSFw6EMjWlPgr4)
+<br>
+
+sha1sum: abbeaf45e0a8ce4873621f1e5fc7f0309ef9219b  FruityWifi-1.7-SD-raspbian.7z
+
+How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
+
+**IMPORTANT**: replace origin and destination path with your details <br>
+Example: `dd if=FruityWifi-1.7-SD-raspbian.img of=/dev/mmcblk0 bs=512`<br>
+
+pi: **raspberry**
+<br><br>
+http://localhost:8000 (HTTP) <br>
+https://localhost:8443 (HTTPS)
+<br><br>
+user: admin <br>
+pass: admin
+<br><br>
