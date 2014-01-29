@@ -3,7 +3,7 @@
 script: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/master/install-FruityWifi.sh)
 <br>**Note**: you need to download the master.zip file.
 
-- You need Kali Linux installed or a Live CD version to use this script.
+- You need a Debian (or based) installed (or a Live CD version) to use this script.
 - Download the zip file from https://github.com/xtr4nge/FruityWifi/archive/master.zip
 - Unzip the file and run **install-FruityWifi.sh** (This script will install all the dependencies and setups)
 - Done. 
