@@ -18,4 +18,4 @@ Ensure that Autostart module is enabled before to restart the system.
 
 Verify that you have the following entry in /etc/rc.local
 ![](https://farm8.staticflickr.com/7329/13101953904_f773ea04a0_c.jpg)
-<br>**Note**: This entry is automaticaly added when the module is enabled. 
+<br>**Note**: This entry is automatically added when the module is enabled. 
