@@ -3,7 +3,7 @@
 List the available modules
 ![](https://farm4.staticflickr.com/3679/13101679675_63f70b69b4_c.jpg)
 
-Install Autostart module
+Install **Autostart** module
 ![](https://farm8.staticflickr.com/7401/13101954094_bcab368cc5_c.jpg)
 
 Access Autostart module: **View**
