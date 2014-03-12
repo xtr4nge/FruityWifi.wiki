@@ -4,6 +4,7 @@ List the available modules
 Install **Autostart** module
 ![](https://farm8.staticflickr.com/7401/13101954094_bcab368cc5_c.jpg)
 
+Access Autostart module: **View**
 ![](https://farm8.staticflickr.com/7437/13101954034_b1792f8750_c.jpg)
 
 ![](https://farm8.staticflickr.com/7371/13102229274_3a68fc261f_c.jpg)
