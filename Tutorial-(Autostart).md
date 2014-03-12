@@ -14,3 +14,5 @@ List the available modules
 ![](https://farm4.staticflickr.com/3758/13101679585_03c70d50bb_c.jpg)
 
 ![](https://farm8.staticflickr.com/7329/13101953904_f773ea04a0_c.jpg)
+
+**Note**: This entry is automatically added when the module is enabled.
