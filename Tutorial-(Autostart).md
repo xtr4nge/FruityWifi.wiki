@@ -12,7 +12,7 @@ Access Autostart module: **View**
 Setup the module from **options tab**. Select the modules and services to be enable on startup.
 ![](https://farm8.staticflickr.com/7371/13102229274_3a68fc261f_c.jpg)
 
-Verify that the module is full installed and enabled.
+Verify that the module is fully installed and enabled.
 ![](https://farm3.staticflickr.com/2475/13101798623_87296ea072_c.jpg)
 
 Ensure that Autostart is enabled before to restart the system.
