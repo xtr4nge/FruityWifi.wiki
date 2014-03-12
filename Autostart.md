@@ -13,8 +13,8 @@ Setup the module from **options tab**. Select the modules and services to be ena
 Verify that Autostart module is full installed and enabled.
 ![](https://farm3.staticflickr.com/2475/13101798623_87296ea072_c.jpg)
 
-Keep Autostart module enabled before to restart the system.
+Verify that Autostart module is enabled before to restart the system.
 ![](https://farm4.staticflickr.com/3758/13101679585_03c70d50bb_c.jpg)
 
-Verify that you have the following entry in rc.local
+Verify that you have the following entry in /etc/rc.local
 ![](https://farm8.staticflickr.com/7329/13101953904_f773ea04a0_c.jpg)
