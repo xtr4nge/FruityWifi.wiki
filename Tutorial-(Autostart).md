@@ -9,6 +9,7 @@ List the available modules
 
 ![](https://farm8.staticflickr.com/7371/13102229274_3a68fc261f_c.jpg)
 
+Setup the module from **options tab**. Select the modules and services to be enable on startup.
 ![](https://farm3.staticflickr.com/2475/13101798623_87296ea072_c.jpg)
 
 ![](https://farm4.staticflickr.com/3758/13101679585_03c70d50bb_c.jpg)
