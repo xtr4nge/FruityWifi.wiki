@@ -1,4 +1,4 @@
-List of available modules
+List the available modules
 ![](https://farm4.staticflickr.com/3679/13101679675_63f70b69b4_c.jpg)
 
 Install **Autostart** module
