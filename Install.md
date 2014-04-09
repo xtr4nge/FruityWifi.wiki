@@ -44,8 +44,7 @@ Example: `dd if=FruityWifi-1.9-SD-pwnpi.img of=/dev/mmcblk0 bs=512`<br>
 
 root: **toor** (user:pass)
 <br><br>
-http://localhost:8000 (HTTP) <br>
-https://localhost:8443 (HTTPS)
+http://localhost/FruityWifi 
 <br><br>
 user: admin <br>
 pass: admin
