@@ -40,7 +40,7 @@ sha1sum: 22482a1a8a3cefcf6bceeff93a87c79521493ef5  FruityWifi-1.9-SD-pwnpi.img.7
 How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
 
 **IMPORTANT**: replace origin and destination path with your details <br>
-Example: `dd if=FruityWifi-1.7-SD-pwnpi.img of=/dev/mmcblk0 bs=512`<br>
+Example: `dd if=FruityWifi-1.9-SD-pwnpi.img of=/dev/mmcblk0 bs=512`<br>
 
 root: **toor** (user:pass)
 <br><br>
