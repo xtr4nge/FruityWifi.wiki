@@ -32,10 +32,10 @@ pass: admin
 
 ### SD image for Raspberry Pi (Pwnpi version) [FruityWifi v1.9]
 
-Link: [FruityWifi-1.9-SD-pwnpi](https://mega.co.nz/#!TsRwxASJ!Ka7icN3IWrgWNiHM8id82fyBN4jYYYBeirb7HMP3868)
+Link: [FruityWifi-1.9-SD-pwnpi](https://mega.co.nz/#!msQBkDoY!520U9XWEbtCou8NWkY7X87ADS1wlcboL4KWwuRost9c)
 <br>
 
-sha1sum: 22482a1a8a3cefcf6bceeff93a87c79521493ef5  FruityWifi-1.9-SD-pwnpi.img.7z
+sha1sum: 08b725f9e7da94345aa9d9f25ad869457631e441  FruityWifi-1.9-SD-pwnpi.img.7z
 
 How to: http://docs.kali.org/armel-armhf/install-kali-linux-arm-raspberry-pi <br>
 
@@ -44,7 +44,8 @@ Example: `dd if=FruityWifi-1.9-SD-pwnpi.img of=/dev/mmcblk0 bs=512`<br>
 
 root: **toor** (user:pass)
 <br><br>
-http://localhost/FruityWifi 
+http://localhost:8000 (HTTP) <br>
+https://localhost:8443 (HTTPS)
 <br><br>
 user: admin <br>
 pass: admin
