@@ -1,5 +1,5 @@
 ### [Install](https://github.com/xtr4nge/FruityWifi/wiki/Install) | [Manual]
-[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/080d09d574c44ef246b87e11ed2468fc "githalytics.com")](http://githalytics.com/xtr4nge/FruityWifi)
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/080d09d574c44ef246b87e11ed2468fc "githalytics.com")]
 (https://github.com/xtr4nge/FruityWifi/wiki/Manual) | [Tutorials](https://github.com/xtr4nge/FruityWifi/wiki/_pages)
 
 ## Welcome to the FruityWifi wiki!
