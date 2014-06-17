@@ -29,6 +29,7 @@ Using the installation script all the required dependencies, scripts and setup c
 
 ![Captive](http://farm6.staticflickr.com/5494/10913832583_217319c11f_z.jpg)
 
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/080d09d574c44ef246b87e11ed2468fc "githalytics.com")](http://githalytics.com/xtr4nge/FruityWifi)
 <script>
   (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
   (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
@@ -39,4 +40,3 @@ Using the installation script all the required dependencies, scripts and setup c
   ga('send', 'pageview');
 
 </script>
-[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/080d09d574c44ef246b87e11ed2468fc "githalytics.com")](http://githalytics.com/xtr4nge/FruityWifi)
