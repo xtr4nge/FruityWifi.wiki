@@ -18,6 +18,12 @@ Available modules:
 - mdk3
 - ngrep
 - Captive Portal
+- Nessus
+- Ettercap
+- Tcpdump
+- AutoSSH
+- Supplicant
+- 3G/4G
 
 ![Modules](http://farm6.staticflickr.com/5477/10913832783_aed9b21755_z.jpg)
 
