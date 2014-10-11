@@ -9,7 +9,6 @@ apt-get -y install nginx php5-fpm
 <br>rm /etc/nginx/sites-enabled/default
 <br>
 <br>cd /etc/nginx/sites-enabled/
-<br>
 <br>wget https://raw.githubusercontent.com/xtr4nge/FruityWifi/master/nginx-setup/FruityWifi
 <br>
 <br>cd /etc/php5/fpm/pool.d/
@@ -34,7 +33,7 @@ http://localhost:8000 [FruityWifi HTTP]
 <br>http://localhost [HTTP]
 <br>https://localhost [HTTPS]
 <br>
-**You can also try checking the open ports:**
+<br>**You can also try checking the open ports:**
 <br>nmap -p 80,443,8000,8443 localhost
 <br>or
 <br>netstat -anp|grep -iEe "(:80 |:443 |:8000 |:8443 ).+ LISTEN"
