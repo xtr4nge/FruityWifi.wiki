@@ -36,5 +36,5 @@ http://localhost:8000 [FruityWifi HTTP]
 <br>**You can also try checking the open ports:**
 <br>nmap -p 80,443,8000,8443 localhost
 <br>or
-<br>netstat -anp|grep -iEe "(:80 |:443 |:8000 |:8443 ).+ LISTEN"
+<br>netstat -anp | grep -iEe "(:80 |:443 |:8000 |:8443 ).+ LISTEN"
 <br>
