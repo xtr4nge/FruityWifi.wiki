@@ -1,8 +1,8 @@
 ## Nginx + PHP-FPM
-**In case that you need to re-install/setup Nginx, please follow these steps:**
+In case that you need to re-install/setup Nginx, please follow these steps:
 <br>
 ### SETUP
-<br>apt-get -y install nginx php5-fpm
+apt-get -y install nginx php5-fpm
 <br>mkdir /etc/nginx/ssl
 <br>openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out  /etc/nginx/ssl/nginx.crt
 <br>
@@ -28,7 +28,7 @@
 <br>update-rc.d nginx defaults
 <br>
 ### CHECK
-<br>http://localhost:8000 [FruityWifi HTTP]
+http://localhost:8000 [FruityWifi HTTP]
 <br>https://localhost:8443 [FruityWifi HTTPS]
 <br>
 <br>http://localhost [HTTP]
