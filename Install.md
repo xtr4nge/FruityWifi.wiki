@@ -1,5 +1,5 @@
 ### Kali Linux Version
-FruityWifi is now part of the Kali Linux repositories.
+FruityWifi is now part of Kali Linux repositories.
 - `apt-get install fruitywifi`
 - `/etc/init.d/fruitywifi start`
 - `/etc/init.d/php-fpm start`
