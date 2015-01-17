@@ -2,7 +2,7 @@
 FruityWifi is now part of Kali Linux repositories.
 - `apt-get install fruitywifi`
 - `/etc/init.d/fruitywifi start`
-- `/etc/init.d/php-fpm start`
+- `/etc/init.d/php5-fpm start`
 
 Go to **http://localhost:8000** (for http) <br>
 Go to **https://localhost:8443** (for https) 
