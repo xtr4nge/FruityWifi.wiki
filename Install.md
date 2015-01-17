@@ -42,7 +42,8 @@ script: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/maste
 - Unzip the file and run **install-FruityWifi.sh** (This script will install all the dependencies and setups)
 - Done. 
 
-Go to **http://localhost/FruityWifi** (I recommend to setup https) 
+Go to **http://localhost:8000** (for http) <br>
+Go to **https://localhost:8443** (for https) 
 
 user: admin<br>
 pass: admin
