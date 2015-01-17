@@ -1,3 +1,19 @@
+### Kali Linux Version
+FruityWifi is now part of the Kali Linux repositories.
+- `apt-get install fruitywifi`
+- `/etc/init.d/fruitywifi start`
+- `/etc/init.d/php-fpm start`
+
+Go to **http://localhost:8000** (for http) <br>
+Go to **https://localhost:8443** (for https) 
+
+user: admin<br>
+pass: admin
+<br><br>
+Note: installing `fruitywifi` will install all modules. If you want to install only some modules, you can install  `fruitywifi-core` first and then each module, for example `fruitywifi-module-dnsspoof`. 
+<br><br>
+
+
 ### x86/x64 Version
 
 script: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/master/install-FruityWifi.sh)
@@ -8,10 +24,12 @@ script: [install-FruityWifi.sh](https://github.com/xtr4nge/FruityWifi/blob/maste
 - Unzip the file and run **install-FruityWifi.sh** (This script will install all the dependencies and setups)
 - Done. 
 
-Go to **http://localhost/FruityWifi** (I recommend to setup https) 
+Go to **http://localhost:8000** (for http) <br>
+Go to **https://localhost:8443** (for https) 
 
 user: admin<br>
 pass: admin
+<br><br>
 
 
 ### ARM version (Raspberry Pi)
@@ -28,6 +46,7 @@ Go to **http://localhost/FruityWifi** (I recommend to setup https)
 
 user: admin<br>
 pass: admin
+<br><br>
 
 
 ### SD image for Raspberry Pi (Pwnpi version) [FruityWifi v1.9]
