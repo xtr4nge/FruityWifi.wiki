@@ -1,4 +1,4 @@
-**I can't login to FruitWifi web interface and I see weird characters on the page like "?>"**
+**I can't login to FruitWifi and I see weird characters on the page like "?>"**
 <br>Enable PHP short_open_tag on php.ini file
 <br>
 <br>
