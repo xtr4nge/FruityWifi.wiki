@@ -15,15 +15,15 @@ Verify that the file /etc/sudoers.d/fruitywifi exists with privileges [owner:roo
 <br>We saw this behaviour with wireless cards not supported by Hostapd, please try with Airmon-ng mode.
 <br>
 <br>
-**I can't enable some modules.**
+**I can't enable some modules**
 <br>There are some modules that require other modules or services to be enabled first, such us Mana that requires [Hostapd-Mana] Wireless being enabled before.
 <br>
 <br>
-**I can't install one of the modules|plugins.**
+**I can't install one of the modules|plugins**
 <br>Verify that all the dependecies are installed accessing the module page using the web interface.
 <br>
 <br>
-**Still... I can't install one of the modules|plugins.**
+**Still... I can't install one of the modules|plugins**
 <br>Try to run the installation script manually. Each module|plugin contains an
 installation script. Go to the folder /usr/share/fruitywifi/www/modules/{module-name}/includes/ and
 execute manually the script install.sh. You will see on the screen output what the problem is.
