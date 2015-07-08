@@ -30,4 +30,4 @@ execute manually the script install.sh. You will see on the screen output what t
 <br>
 <br>
 **Other**
-<br>You can always submit the issues and problems on Github. We will help you as soon as possible and it will help us to identify and fix bugs. :: [Issues Page](https://github.com/xtr4nge/FruityWifi/issues)
+<br>You can always submit the issues and problems on Github. We will help you as soon as possible and it will help us to identify and fix bugs. :: [issues page](https://github.com/xtr4nge/FruityWifi/issues)
