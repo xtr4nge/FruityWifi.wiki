@@ -51,6 +51,7 @@ pass: admin
 
 
 ### SD image for Raspberry Pi (Pwnpi version) [FruityWifi v1.9]
+*** Note: This image contains a very old FruityWifi version. We recommend to upgrade to the latest FruityWifi version.
 
 Link: [FruityWifi-1.9-SD-pwnpi](https://mega.co.nz/#!msQBkDoY!520U9XWEbtCou8NWkY7X87ADS1wlcboL4KWwuRost9c)
 <br>
@@ -72,7 +73,8 @@ pass: admin
 <br><br>
 
 
-### SD image for Raspberry Pi (Raspbian version) [FruityWifi v1.7]
+### SD image for Raspberry Pi (Raspbian version) [FruityWifi v1.7] 
+*** Note: This image contains a very old FruityWifi version. We recommend to upgrade to the latest FruityWifi version.
 
 Link: [FruityWifi-1.7-SD-Raspbian](https://mega.co.nz/#!WxBjBKIS!FDocKTxYw-XXNgQIPcVmZmJhfoJz3qSFw6EMjWlPgr4)
 <br>
