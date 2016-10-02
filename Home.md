@@ -1,7 +1,7 @@
 ### [Install](https://github.com/xtr4nge/FruityWifi/wiki/Install) | [Manual](https://github.com/xtr4nge/FruityWifi/wiki/Manual) | [Tutorials](https://github.com/xtr4nge/FruityWifi/wiki/_pages) | [FruityProxy](https://github.com/xtr4nge/FruityProxy/wiki) | [FAQ](https://github.com/xtr4nge/FruityWifi/wiki/FAQ)
 
-## Welcome to the FruityWifi wiki!
-FruityWifi is a wireless network auditing tool. The application can be installed in any Debian based system adding the extra packages. Tested in Debian, Kali Linux, Kali Linux ARM (Raspberry Pi), Raspbian (Raspberry Pi), Pwnpi (Raspberry Pi), Bugtraq.
+## Welcome to the FruityWiFi wiki!
+FruityWifi is a wireless network auditing tool. The application can be installed in any Debian based system adding the extra packages. Tested in Debian, Kali Linux, Kali Linux ARM (Raspberry Pi), Raspbian (Raspberry Pi), NetHunter, Pwnpi (Raspberry Pi), Bugtraq.
 
 ![Status](http://farm3.staticflickr.com/2848/10913567126_e9375a8979_z.jpg)
 
