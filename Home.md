@@ -7,23 +7,7 @@ FruityWifi is a wireless network auditing tool. The application can be installed
 
 With the new version, it is possible to install external modules. This functionality gives the user more flexibility and the FruityWifi can be customized. The modules can be added or removed anytime using the on-line repository. 
 
-Available modules:
-- Hostapd Karma
-- URLsnarf
-- DNSspoof
-- Kismet
-- Squid (code injection capabilities)
-- SSLstrip (code injection capabilities)
-- nmap
-- mdk3
-- ngrep
-- Captive Portal
-- Nessus
-- Ettercap
-- Tcpdump
-- AutoSSH
-- Supplicant
-- 3G/4G
+Available modules: [Modules](https://github.com/xtr4nge/FruityWifi/wiki/Modules)
 
 ![Modules](http://farm6.staticflickr.com/5477/10913832783_aed9b21755_z.jpg)
 
