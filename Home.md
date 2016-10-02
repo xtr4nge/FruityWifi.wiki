@@ -13,7 +13,7 @@ Available modules: [Modules](https://github.com/xtr4nge/FruityWifi/wiki/Modules)
 
 **Note**: New modules are being developed continuously and can be installed from the modules page.
 
-Using the installation script all the required dependencies, scripts and setup can be installed, or if you prefer you can download a SD image of Pwnpi 3.0 with FruityWifi v1.6 from the wiki page: [Install](https://github.com/xtr4nge/FruityWifi/wiki/Install)
+Using the installation script all the required dependencies, scripts and setup can be installed. Wiki page: [Install](https://github.com/xtr4nge/FruityWifi/wiki/Install)
 
 ![SSLstrip](http://farm6.staticflickr.com/5507/10913527725_7b48c043e9_z.jpg)
 
