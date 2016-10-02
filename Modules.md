@@ -1,7 +1,5 @@
 External modules can be added from the menu option **Modules**
 
-![Modules](http://imageshack.us/a/img856/5923/dfku.png) 
-<br>
 ### Modules List [2016-10-02]<br>
 + [3g_4g](https://github.com/xtr4nge/module_3g_4g)<br>
 - [ap](https://github.com/xtr4nge/module_ap)<br>
