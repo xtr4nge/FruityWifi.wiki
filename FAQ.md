@@ -1,9 +1,9 @@
-**I can't login to FruitWifi and I see weird characters on the page like "?>"**
+**I can't login to FruitWiFi and I see weird characters on the page like "?>"**
 <br>Enable PHP short_open_tag on php.ini file
 <br>
 <br>
 **I can't do anything and I can't save the setup using the config page (web interface)**
-<br>This is a privileges problem. FruityWifi uses sudo to execute commands.
+<br>This is a privileges problem. FruityWiFi uses sudo to execute commands.
 Verify that the file /etc/sudoers.d/fruitywifi exists with privileges [owner:root, group:root]
 <br>
 <br>
