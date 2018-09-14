@@ -18,14 +18,3 @@ Using the installation script all the required dependencies, scripts and setup c
 ![SSLstrip](http://farm6.staticflickr.com/5507/10913527725_7b48c043e9_z.jpg)
 
 ![Captive](http://farm6.staticflickr.com/5494/10913832583_217319c11f_z.jpg)
-
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-44993939-1', 'github.com');
-  ga('send', 'pageview');
-
-</script>
