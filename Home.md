@@ -3,7 +3,8 @@
 ## Welcome to the FruityWiFi wiki!
 FruityWiFi is a wireless network auditing tool. The application can be installed in any Debian based system adding the extra packages. Tested in Debian, Kali Linux, Kali Linux ARM (Raspberry Pi), Raspbian (Raspberry Pi), NetHunter, Pwnpi (Raspberry Pi), Bugtraq.
 
-## Important Note: At the moment, I recommend using Debian Jessie based systems until updating dependencies and setup for Debian Stretch.
+## Important Note: 
+**At the moment, I recommend using Debian Jessie based systems until updating dependencies and setup for Debian Stretch.**
 
 ![Status](http://farm3.staticflickr.com/2848/10913567126_e9375a8979_z.jpg)
 
